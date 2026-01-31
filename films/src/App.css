@@ -1,0 +1,29 @@
+#root {
+  max-width: 300px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.cards {
+  list-style: none;
+  padding-inline-start: 0;
+}
+
+.cards .card-item + .card-item { 
+  margin-top: 15px;
+}
+
+.card {
+  background-color: whitesmoke;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card-body-stars {
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  padding-inline-start: 0;
+}
